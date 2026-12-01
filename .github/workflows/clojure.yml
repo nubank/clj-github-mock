@@ -16,6 +16,9 @@ jobs:
 
     runs-on: ubuntu-latest
 
+    permissions:
+      content: read
+
     steps:
       - uses: actions/checkout@v7
 
