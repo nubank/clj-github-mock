@@ -1,6 +1,9 @@
 # Changelog
 
- ## 0.4.0
+## 0.5.0
+- Update dependencies
+
+## 0.4.0
 - **[BREAKING]** Include line breaks every 60 characters in base64 encoded strings to mirror what the actual GitHub API does
 - Add support for Git blobs endpoints (https://docs.github.com/en/rest/git/blobs?apiVersion=2022-11-28#get-a-blob)
 
